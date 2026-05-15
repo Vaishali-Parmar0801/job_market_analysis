@@ -9,7 +9,7 @@
 | Attribute | Detail |
 |-----------|--------|
 | **Tool** | Tableau |
-| **Time Period** | 2017 Q4 – 2021 Q4 |
+| **Time Period** | 2017 Q4 - 2021 Q4 |
 | **Data Source** | Job Market Dataset (.csv) |
 | **Job Levels** | Internship, Entry Level, Associate, Mid-Senior, Director, Executive |
 | **Industries** | IT Services, Software, Education, Retail, Media, Travel, Hotels, and more |
